@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Mochi Pet - ESP32-S3-LCD-1.28</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f4f8;
+            color: #333;
+        }
+        header {
+            background-color: #ff6f61;
+            color: white;
+            text-align: center;
+            padding: 2em;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        nav {
+            background-color: #333;
+            padding: 1em;
+        }
+        nav a {
+            color: white;
+            margin: 0 1em;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ff6f61;
+        }
+        section {
+            padding: 2em;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h2 {
+            color: #ff6f61;
+        }
+        .button {
+            display: inline-block;
+            padding: 0.5em 1em;
+            background-color: #ff6f61;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 1em;
+        }
+        .button:hover {
+            background-color: #e55a50;
+        }
+        footer {
+            text-align: center;
+            padding: 1em;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Mochi Pet</h1>
+        <p>A Virtual Pet for Your Waveshare ESP32-S3-LCD-1.28</p>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#hardware">Hardware</a>
+        <a href="#install">Install</a>
+        <a href="#customize">Customize</a>
+        <a href="#download">Download</a>
+    </nav>
+    <section id="about">
+        <h2>About My Mochi Pet</h2>
+        <p>My Mochi Pet is a fun virtual pet project for the Waveshare ESP32-S3-LCD-1.28. Interact with your pet using the touch screen to feed it, and shake the device to wake it up or make it move. Built with MicroPython, this project is perfect for IoT enthusiasts and hobbyists.</p>
+    </section>
+    <section id="hardware">
+        <h2>Hardware</h2>
+        <p>The project uses the <a href="https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28">Waveshare ESP32-S3-LCD-1.28</a>, featuring:</p>
+        <ul>
+            <li>1.28-inch round IPS LCD (240x240, GC9A01 driver)</li>
+            <li>ESP32-S3R2 SoC with Wi-Fi and BLE 5.0</li>
+            <li>QMI8658 6-axis IMU (accelerometer and gyroscope)</li>
+            <li>Lithium battery charging chip (ETA6096)</li>
+            <li>16MB Flash, 2MB PSRAM</li>
+        </ul>
+    </section>
+    <section id="install">
+        <h2>Installation Guide</h2>
+        <p>Follow these steps to set up your Mochi Pet:</p>
+        <ol>
+            <li>Install Thonny IDE from <a href="https://thonny.org">thonny.org</a>.</li>
+            <li>Download the MicroPython firmware for ESP32-S3 from <a href="https://micropython.org">micropython.org</a>.</li>
+            <li>Connect the ESP32-S3-LCD-1.28 to your PC via USB-C, long-press the BOOT key, click RESET, and release BOOT to enter Download Mode.</li>
+            <li>In Thonny, select Tools > Options > Interpreter, choose MicroPython (ESP32) and the correct COM port.</li>
+            <li>Flash the firmware using Thonny (select the .bin file and set address to 0x0).</li>
+            <li>Upload the provided <a href="#download">Mochi Pet code</a> to the board.</li>
+            <li>Reset the board to run the pet application.</li>
+        </ol>
+    </section>
+    <section id="customize">
+        <h2>Customize Your Mochi Pet</h2>
+        <p>Modify the pet’s appearance or behavior by editing the MicroPython code:</p>
+        <ul>
+            <li><strong>Animations</strong>: Update the bitmap arrays in <code>main.py</code> to change the pet’s sprites.</li>
+            <li><strong>Interactions</strong>: Adjust the touch and IMU thresholds in the code to alter responsiveness.</li>
+            <li><strong>Wi-Fi Features</strong>: Add network connectivity for remote pet control (see code comments).</li>
+        </ul>
+        <p>Refer to the <a href="#download">source code</a> for detailed comments on customization.</p>
+    </section>
+    <section id="download">
+        <h2>Download</h2>
+        <p>Download the firmware and source code:</p>
+        <a href="https://github.com/your-repo/mochi-pet-esp32s3" class="button">Source Code (GitHub)</a>
+        <p>Note: Replace the GitHub link with your actual repository after uploading the code.</p>
+    </section>
+    <footer>
+        <p>&copy; 2025 My Mochi Pet Project</p>
+    </footer>
+</body>
+</html>
